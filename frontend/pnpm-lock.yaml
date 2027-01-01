@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@hookform/resolvers':
         specifier: ^7.0.0
-        version: 7.1.0(@standard-schema/spec@1.1.0)(react-hook-form@7.95.0(@types/react@19.3.4)(react@19.3.1))(yup@1.7.1)(zod@4.4.3)
+        version: 7.1.2(@standard-schema/spec@1.1.0)(react-hook-form@7.95.0(@types/react@19.3.4)(react@19.3.1))(yup@1.7.1)(zod@4.4.3)
       bootstrap:
         specifier: ^5.3.3
         version: 5.3.9(@popperjs/core@2.11.8)
@@ -254,8 +254,8 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@hookform/resolvers@7.1.0':
-    resolution: {integrity: sha512-6eJuSJJhkFI/KpnF6JWq71pgF/wxlpRi6TQqit1Nb4wvVT2TteFdk+N5TVxHgRirzYPIPfIcD15H9ROiSmdgEg==}
+  '@hookform/resolvers@7.1.2':
+    resolution: {integrity: sha512-pfC4Dw+QsoHtRBXTKdQaRvs3kpy76L3mgRaLnKekYr9DQREtQx4zrVoZHnBb44+ZZWe5CMFqpqQ5t+SBa7KXgQ==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -2097,7 +2097,7 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@hookform/resolvers@7.1.0(@standard-schema/spec@1.1.0)(react-hook-form@7.95.0(@types/react@19.3.4)(react@19.3.1))(yup@1.7.1)(zod@4.4.3)':
+  '@hookform/resolvers@7.1.2(@standard-schema/spec@1.1.0)(react-hook-form@7.95.0(@types/react@19.3.4)(react@19.3.1))(yup@1.7.1)(zod@4.4.3)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.95.0(@types/react@19.3.4)(react@19.3.1)
